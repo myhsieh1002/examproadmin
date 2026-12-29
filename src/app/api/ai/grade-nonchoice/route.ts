@@ -87,7 +87,7 @@ ${(user_answer || '').toString().trim() || '（空白）'}
 }`
 
     const message = await client.messages.create({
-      model: 'claude-sonnet-4-5-20250929',
+      model: 'claude-sonnet-5-6',
       max_tokens: 2000,
       system: GRADER_SYSTEM,
       messages: [{ role: 'user', content: userPrompt }],
